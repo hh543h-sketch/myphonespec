@@ -1,0 +1,15 @@
+# wrangler.toml
+# Cloudflare Pages & D1 Configuration
+
+name = "myphonespec"
+compatibility_date = "2026-06-04"
+
+# Configuration for Cloudflare Pages build outputs
+[pages_build]
+directory = "dist"
+
+# D1 Database binding to "DB"
+[[d1_databases]]
+binding = "DB"
+database_name = "myphonespec_db"
+database_id = "c7f4c69f-79c2-498b-871d-41a81f5c42fb" # Replace with your actual Cloudflare D1 database ID

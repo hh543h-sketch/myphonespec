@@ -1,0 +1,6 @@
+{
+  "name": "MyPhoneSpec",
+  "description": "Premium mobile specification search, comparisons, and phone finder, modeled after 91mobiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
